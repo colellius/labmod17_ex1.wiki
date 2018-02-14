@@ -20,43 +20,19 @@
 
 ![](https://github.com/colellius/labmod17_ex1/blob/79b2d1209dc02ab8cb2a92bd09dd9be10b6c6382/img/tutorial/5.JPG)
 
-* per realizzare le sporgenze laterali ho utilizzato **faces select** 
+* per realizzare le sporgenze laterali ho agito sulla geometria spostando edges e vertici per rendere la geometria più simile alle immagini di riferimento
 
-![](https://github.com/colellius/labmod17_ex1/blob/79b2d1209dc02ab8cb2a92bd09dd9be10b6c6382/img/tutorial/6.JPG)
-
-* con il comando **extrude** ho realizzato le sporgenze
-
-![](https://github.com/colellius/labmod17_ex1/blob/79b2d1209dc02ab8cb2a92bd09dd9be10b6c6382/img/tutorial/7.JPG)
-
-* sono passata alla modellazione dei vertici tramite **vertices select** e con il comando **connect** 
-
-![](https://github.com/colellius/labmod17_ex1/blob/79b2d1209dc02ab8cb2a92bd09dd9be10b6c6382/img/tutorial/8.JPG)
-
-* ho utilizzato il comando **select edges** sulla porzione laterale della sporgenza e li ho rimossi con **remove**
-
-![](https://github.com/colellius/labmod17_ex1/blob/79b2d1209dc02ab8cb2a92bd09dd9be10b6c6382/img/tutorial/9.JPG)
-
-* per rendere meno "morbide" le sporgenze ho utilizzato **vertices select** e **connect** per ricreare diversi edges che ridefinissero la sporgenza laterale
-
-![](https://github.com/colellius/labmod17_ex1/blob/79b2d1209dc02ab8cb2a92bd09dd9be10b6c6382/img/tutorial/10.JPG)
+### Parte superiore
+* per realizzare la parte superiore della torcia ho selezionato la faccia superiore del cilindro, **inset** selezionato le facce piccole appena create e **extrude**, infine per svasare il cilindro ho selezionato i due bordi delle facce appena estruse e le ho ingrandite con il comando **uniform scale**
 
 * infine per realizzare l'interrutore ho selezionato la faccia con **select faces** e applicato **inset** e, sulla piccola porzione creata, **extrude**
 
+
 ### Secondo componente
+* Per realizzare l'interruttore ho creato una **box** con abbastanza loop da permettermi di modificarla adeguatamente, ho lavorato sugli edges con il comando **move** in modo da creare l'effetto raffigurato nelle immagini di riferimento.
 
-* per la realizzazione del secondo componente, ovvero la parte superiore della torcia, ho iniziato con **create cylinder**, ho creato quindi un cilindro che avesse la stessa dimensione della parte superiore del componente precedentemente realizzato e utilizzando il comando **snaps toggle** e **move** l'ho posizionato in alto. 
+* Ho unito l'interruttore al corpo della torcia, aiutandomi con lo **snap toggle**
 
-![](https://github.com/colellius/labmod17_ex1/blob/79b2d1209dc02ab8cb2a92bd09dd9be10b6c6382/img/tutorial/11.JPG)
-![](https://github.com/colellius/labmod17_ex1/blob/79b2d1209dc02ab8cb2a92bd09dd9be10b6c6382/img/tutorial/12.JPG)
-
-* **right clic**, **convert to editable poly** e ho selezionato il cilindro con **polygon select** e con il comando **extrude** ho creato uno spessore 
-* con **faces select** ho selezionato la faccia superiore e quella inferiore e le ho eliminate con **remove**
-
-![](https://github.com/colellius/labmod17_ex1/blob/79b2d1209dc02ab8cb2a92bd09dd9be10b6c6382/img/tutorial/13.JPG)
-
-![](https://github.com/colellius/labmod17_ex1/blob/79b2d1209dc02ab8cb2a92bd09dd9be10b6c6382/img/tutorial/14.JPG)
-
-![](https://github.com/colellius/labmod17_ex1/blob/79b2d1209dc02ab8cb2a92bd09dd9be10b6c6382/img/tutorial/15.JPG)
 
 
 
